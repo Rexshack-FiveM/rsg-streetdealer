@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS rsg_streetdealer_sales (day INT UNSIGNED NOT NULL, citizenid VARCHAR(12) NOT NULL, dealer TINYINT UNSIGNED NOT NULL, product VARCHAR(40) NOT NULL, sold INT UNSIGNED NOT NULL DEFAULT 0, PRIMARY KEY (day, citizenid, dealer, product), KEY citizenid (citizenid));
