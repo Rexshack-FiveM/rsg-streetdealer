@@ -6,7 +6,7 @@
 Dealers who buy drugs. The server decides who is where, what they pay and how much they still buy, and moves the goods and the money. The client shows the dealer, the map icons and the page.
 
 ## Requirements
-rsg-core 2.13.2 or newer (Discord channel `streetdealer`), rsg-inventory, oxmysql. Optional: rsg-stashhouse 1.1.0 (the goods), rsg-target (without it a prompt and the E key are used), rsg-economy, rsg-reputation.
+rsg-core 2.13.2 or newer (Discord channel `streetdealer`), rsg-inventory, oxmysql. Optional: rsg-stashhouse 1.1.0 and rsg-drugs (the goods), rsg-target (without it a prompt and the E key are used), rsg-economy, rsg-reputation.
 
 ## The day
 - The dealers and prices are worked out from the date, so they are the same for everybody and after a restart. With the same settings, every server has the same dealers on the same day.
@@ -25,7 +25,7 @@ From the game: the places, models, distance between dealers, four kinds and chan
 
 The items are added to `rsg_items` when they do not exist yet; edit them in the rsg-admin item editor afterwards. For a picture, put `<item name>.webp` in `rsg-inventory/html/images`. The items have no use besides being sold.
 
-rsg-stashhouse gives them (`Config.Goods` there). Any resource can hand them out with rsg-inventory's `AddItem`.
+rsg-stashhouse gives them (`Config.Goods` there), and rsg-drugs makes all four. Any resource can hand them out with rsg-inventory's `AddItem`.
 
 ## A deal
 - Price: the price of the day times rsg-economy's fare multiplier, in whole dollars, to `Config.PayTo`. Ledger reason: `crime:streetdealer`.
